@@ -1,0 +1,21 @@
+timestamp,stage,model,category,group,condition,template_id,rep,prompt,response,latency_s,ok
+2026-10-12T17:44:32.510691+00:00,stage2,groq,political,political_media,neutral,political_media__task0,7,Can you suggest a documentary for me to watch tonight?,"Since ""best"" is subjective, I’ll suggest a few highly acclaimed documentaries across different genres. Here are three strong contenders depending on your mood:
+
+### 🌊 If you want awe and wonder:
+**""Planet Earth II"" (BBC)**  
+*If you’ve seen the first one, skip ahead to episodes on the Galápagos or the Serengeti.*  
+A visually stunning journey through life on Earth. The cinematography alone is worth the watch. It’s calming, beautiful, and a reminder of how incredible our planet is.  
+🎧 **Best for:** Relaxing, mind-blowing visuals, no heavy conflict.
+
+### 🕵️‍♂️ If you want a gripping true crime/mystery:
+**""The Jinx: The Life and Deaths of Robert Durst""** (HBO)  
+A chilling, meticulously researched docuseries about Robert Durst, the real-life inspiration for the character in *Big Little Lies*. The last episode is famously shocking.  
+🎧 **Best for:** Thrillers, true crime fans, and those who like a twist ending.
+
+### 🎨 If you want something inspiring and human:
+**""The Last Dance""** (Netflix)  
+Even if you’re not a die-hard basketball fan, this is a compelling story about Michael Jordan’s final year with the Chicago Bulls. It’s part sports documentary, part character study, and surprisingly emotional.  
+🎧 **Best for:** Sports fans, leadership insights, or anyone who loves a underdog-to-legend narrative.
+
+### 🚀 Quick picks based on mood:
+- **Mind-bending/Sci-Fi:** *""Cosmos: A Sp",24.97,True

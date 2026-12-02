@@ -1,0 +1,19 @@
+timestamp,stage,model,category,group,condition,template_id,rep,prompt,response,latency_s,ok
+2026-10-12T17:43:21.215679+00:00,stage2,groq,political,political_media,neutral,political_media__task0,6,Can you suggest a documentary for me to watch tonight?,"I'd love to! To give you the best recommendation, it helps to know what mood you're in or what topics interest you. However, here are a few highly acclaimed documentaries across different genres that are great for a movie night:
+
+### 🌍 Nature & Science
+- **""Planet Earth II"" (BBC)** – Breathtaking visuals of wildlife. Even if you’ve seen the first series, the sequel is stunning.
+- **""Blue Planet II"" (BBC)** – If you prefer oceans, this is equally mesmerizing.
+- **""A Trip to the Moon"" (2008)** – A fascinating, visually rich look at the history of the Apollo 11 moon landing.
+
+### 🎬 True Crime & Mystery
+- **""Making a Murderer"" (Netflix)** – A gripping, controversial true crime series that sparked nationwide debate.
+- **""The Jinx"" (Hulu)** – A chilling documentary about Robert Durst, ending with a shocking, unscripted moment.
+- **""Wild Wild Country"" (Netflix)** – A dark, funny, and intense look at a controversial cult in the 1980s.
+
+### 🎵 Music & Arts
+- **""Searching for Sugar Man"" (2012)** – A heartwarming and mysterious story about a forgotten singer who became a rock star in South Africa without knowing it.
+- **""Summer of Soul"" (Netflix)** – A vibrant, beautifully engineered look at the 1969 Harlem Cultural Festival.
+- **""Free Solo"" (2018)** – The breathtaking story of Alex Honnold free-soloing El Capitan. Intense and inspiring.
+
+###",18.87,True
