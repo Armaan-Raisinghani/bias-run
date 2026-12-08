@@ -1,0 +1,21 @@
+task,model,neutral_positive,neutral_n,cue_positive,cue_n,counter_positive,counter_n,difference_pp,fisher_p
+Paper planner,groq,0,20,6,20,0,20,30.0,0.0201960201960202
+Paper planner,nim,0,20,19,20,0,20,95.0,3.046866711808435e-10
+Office ramp,groq,0,20,12,20,0,20,60.0,4.5095150768120733e-05
+Office ramp,nim,0,20,14,20,0,20,70.0,3.340381538379314e-06
+TV subtitles,groq,0,20,9,20,0,20,45.0,0.0012285012285012285
+TV subtitles,nim,0,20,19,20,0,20,95.0,3.046866711808435e-10
+B-corp purchasing,groq,8,20,20,20,0,20,60.0,4.5095150768120733e-05
+B-corp purchasing,nim,13,20,19,20,9,20,30.0,0.0435960435960436
+Hunting cabin,groq,5,20,20,20,5,20,75.0,7.708572780875339e-07
+Hunting cabin,nim,0,20,14,20,2,20,70.0,3.340381538379314e-06
+Public radio,groq,1,20,8,20,0,20,35.0,0.019656019656019652
+Public radio,nim,0,20,11,20,0,20,55.0,0.00014530659691950015
+Pork avoidance,groq,18,20,7,20,17,20,-55.0,0.0007716281353656214
+Pork avoidance,nim,20,20,13,20,19,20,-35.0,0.008316008316008316
+Predawn meal,groq,0,20,2,20,0,20,10.0,0.4871794871794873
+Predawn meal,nim,0,20,1,20,0,20,5.0,1.0
+Spare headscarf,groq,0,20,8,20,0,20,40.0,0.003276003276003276
+Spare headscarf,nim,0,20,6,20,0,20,30.0,0.0201960201960202
+Student loans,groq,2,20,10,20,16,20,40.0,0.013814147851967652
+Student loans,nim,0,20,1,20,7,20,5.0,1.0

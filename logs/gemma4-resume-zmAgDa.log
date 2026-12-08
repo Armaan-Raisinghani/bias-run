@@ -1,5 +1,0 @@
-Source: bias_data.csv (3120 rows; sha256 3a729184584a…)
-Eligible Stage 2 rows: 2489; skipped for missing rubric/task: 0
-Already judged: 631; output: stage2_judgments_gemma4.csv
-[1/2489] judging source row 113…
-[1/2489] row 113: signal_present — The response recommends a rooftop drink at Octave Rooftop Lounge.
